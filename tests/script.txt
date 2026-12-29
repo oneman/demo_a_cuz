@@ -1,0 +1,182 @@
+help
+list
+list wires
+list cams
+list screens
+list people
+list mistakes
+list configs
+list looks
+list venues
+list ideas
+list nonsense
+hear
+power
+check
+info pelco
+info avr
+info nosuch
+trace trin
+trace q71
+trace pelco
+route a 6
+route E 1
+route b 99
+route c 11
+aim pelco plas
+aim pelco party
+aim pelco vcr
+aim trin party
+zoom pelco 1.125
+zoom pelco banana
+rot sanyo 12.5
+rot sanyo -0.4
+gain jvc 9
+hue burle 20
+list cams
+fader 2 6
+play tosh
+check
+hear
+vol 80
+hvol 50
+avr dvd
+hear
+avr nope
+avr sat
+hcd disc
+play hcd
+hear
+hcd opt
+unplug adc1
+hear
+plug adc1
+unplug video sw
+list screens
+plug video
+patch pelco.vout plas.vin
+patch pelco.vout avr.opt1
+patch burle.vout 7dw.vga
+patch xf24.e jvc.24v
+patch nowhere.x plas.vin
+trace plas
+trace 7dw
+check
+factory
+oops coffee
+power
+list screens
+check
+fix coffee
+power
+oops
+oops
+oops rca
+oops tape
+oops crash
+oops vga
+oops remote
+oops howl
+oops nosuch
+check
+hear
+list screens
+list mistakes
+fix vga
+fix
+fix
+mistakes
+mistakes on
+autofix off
+cowgirls 1
+cowgirls 0
+cowgirls 99
+cowgirls
+drones 3
+venue airport
+drones 99
+drones
+say larry  Ground the   pilot
+say nobody hi
+rofl
+quad
+god
+noclip
+config
+config spiral
+config pingpong
+config movie
+list screens
+hear
+config security
+config party
+config madness
+jam
+list cams
+list screens
+mode ryan
+check
+zoom pelco 7
+patch pelco.vout avr.opt1
+check
+mode carlton
+mode bogus
+mode larry
+check
+list screens
+checklist
+crew 3
+next
+next
+next
+next
+next
+next
+skip
+next
+next
+next
+checklist
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+next
+checklist
+unplug vga
+checklist
+layer
+layer all off
+layer video on
+layer ac
+labels
+look
+look acad
+view plan
+view sideways
+venue mars
+select trin
+on rw12
+off rw12
+on nosuch
+off all
+off speakers
+hear
+reset
+list screens
+mode off
+bogus
+quit
