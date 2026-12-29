@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Analog Demo Cousins</title>
+<meta name="claude:search" content="An interactive wiring diagram and simulator for an analog audio and video rig: cameras, tube TVs, a switcher, a mixer, amps and speakers in a to-scale room. Drag to look around, patch cables, run live video feedback, open a Quake-style drop-down console, follow a setup checklist, or let someone break things. It can look like AutoCAD, Windows 3.1, an aviation chart, a blueprint or a green vector scope.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-look="party">
+<header>
+  <h1>Analog Demo Cousins</h1>
+  <div class="seg" id="views" role="group" aria-label="View"></div>
+  <label>Place <select id="venue"></select></label>
+  <label>Look <select id="look"></select></label>
+  <label>Setup <select id="config"></select></label>
+  <button id="btn-sound" aria-pressed="false">Sound</button>
+  <button id="btn-console" aria-expanded="false">Console ~</button>
+</header>
+<main>
+  <div id="stage">
+    <canvas id="c" tabindex="0" aria-label="The rig. Drag to move, scroll or pinch to zoom, click gear to inspect it."></canvas>
+    <div id="toast" role="status"></div>
+    <div id="zoom"><button id="z-in" aria-label="Zoom in">+</button><button id="z-out" aria-label="Zoom out">&minus;</button><button id="z-fit">Fit</button></div>
+    <div id="console" hidden>
+      <div id="log" role="log"></div>
+      <form id="cform"><span>]</span><input id="cin" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Console command"></form>
+    </div>
+  </div>
+  <aside>
+    <div class="seg" id="modes" role="group" aria-label="Mode"></div>
+    <section id="modebox"></section>
+    <section id="gearbox"></section>
+    <section id="layerbox"><h2>Cables</h2><div id="layers"></div></section>
+  </aside>
+</main>
+<script src="rig.js"></script>
+<script src="core.js"></script>
+<script src="video.js"></script>
+<script src="sound.js"></script>
+<script src="draw.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
